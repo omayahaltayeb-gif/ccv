@@ -1,0 +1,983 @@
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>سيرة ذاتية تفاعلية</title>
+  
+  <style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    :root {
+   
+    --dark-bg: #1a202c; 
+    --card-bg: #0a0a0a; 
+     
+      --primary: #1e3a8a;
+      --secondary: #facc15;
+      --bg: #050505;
+      --text: #111827;
+      --card-bg: #0a0a0a;
+      --transition: 0.6s;
+      --border-radius-lg: 15px;
+      --border-radius-sm: 8px;
+     
+      
+    }
+     :root{
+      --accent:#d8dde6;
+      --bg:#121313;
+      --card:#ffffff;
+      --muted:#0a0a0a;
+      --glass: rgba(255,255,255,0.6);
+      --radius:16px;
+      font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    } */
+    /* *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef4ff);color:#0f172a}.container{max-width:1100px;margin:30px auto;padding:20px}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:0 6px 30px rgba(18,38,63,0.08);overflow:hidden;display:grid;grid-template-columns:360px 1fr;gap:24px;padding:24px} */
+.contacts{display:flex;gap:12px;flex-wrap:wrap}
+.icon-btn{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:10px;background:var(--glass);border:1px solid rgba(255, 255, 255, 0.836);cursor:pointer;transition:transform .18s}
+.icon-btn:hover{transform:translateY(-4px)}
+.icon-btn svg{width:20px;height:20px}
+
+/* responsive */
+@media (max-width:880px){.card{grid-template-columns:1fr;}}
+
+.side{
+  padding:18px;background:linear-gradient(180deg,#e7e9f0,#f5f5f7);color:#0e0d0d;border-radius:12px;display:flex;flex-direction:column;align-items:center;gap:18px
+}
+.avatar{width:120px;height:120px;border-radius:50%;overflow:hidden;border:4px solid rgba(236, 229, 229, 0.849)}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-size:22px;margin:0}
+p.role{opacity:0.95;margin:0;font-size:14px}
+
+.btn{background:rgba(207, 199, 199, 0.719);border:none;padding:10px 18px;border-radius:10px;color:#fff;cursor:pointer;font-weight:600}
+
+.stats{display:flex;gap:12px;width:100%;justify-content:space-between}
+.stat{background:rgba(97, 132, 219, 0.733);padding:10px;border-radius:10px;text-align:center;flex:1}
+.stat strong{display:block;font-size:18px}
+.stat span{font-size:12px;opacity:0.9}
+
+.main{padding:6px 6px 24px}
+.about{display:flex;gap:18px;align-items:flex-start}
+.about .text{flex:1}
+.about h2{margin:0 0 8px;font-size:20px}
+.about p{color:var(--muted);line-height:1.6}
+
+/* skills */
+.skills{margin-top:18px}
+.skill{margin-bottom:12px}
+.skill .label{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:6px}
+.bar{background:#e6eefc;border-radius:999px;height:12px;overflow:hidden}
+.bar > i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#6dd1ff)}
+
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{background:#f1f7ff;padding:8px 10px;border-radius:999px;font-size:13px;color:#0a0a0a;border:1px solid rgba(235, 231, 231, 0.89)}
+
+/* section card */
+.section{background:var(--card);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 4px 18px rgba(235, 238, 241, 0.822)}
+.section h3{margin:0 0 10px}
+
+/* contact footer */
+.contact{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.contact a{padding:8px 12px;border-radius:10px;background:#eef6ff;text-decoration:none;color:var(--accent);font-weight:600;border:1px solid rgba(196, 201, 201, 0.753)}
+
+/* small helper */
+.center{display:flex;align-items:center;justify-content:center}
+
+
+
+
+
+
+
+
+:root{
+   
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --muted:#64748b;
+      --accent:#3b82f6;
+      --glass:hsla(218, 13%, 88%, 0.808);
+      --radius:14px;
+      font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0b1220;line-height:1.5}
+    .wrap{max-width:1100px;margin:28px auto;padding:18px}
+
+    /* header */
+    .header{display:flex;gap:18px;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .profile{display:flex;gap:14px;align-items:center}
+    .avatar{width:76px;height:76px;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(12,18,40,0.06)}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .intro h1{margin:0;font-size:20px}
+    .intro p{margin:2px 0 0;color:var(--muted);font-size:14px}
+
+    /* grid of services */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:18px;
+      margin-bottom:22px;
+    }
+    @media (max-width:900px){ .grid{grid-template-columns:1fr} }
+
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:0 8px 30px rgba(12,18,40,0.04);
+      /* display:flex; */
+      gap:14px;
+      align-items:flex-start;
+    }
+    .icon{
+      min-width:58px;
+      height:58px;
+      border-radius:12px;
+      background:var(--glass);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:22px;
+      color:var(--accent);
+      flex-shrink:0;
+    }
+    .card h3{margin:0 0 6px;font-size:16px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .tag{background:#f2f7ff;padding:6px 10px;border-radius:999px;font-size:12px;color:#0b1220;border:1px solid rgba(59,130,246,0.08)}
+
+    /* projects section */
+    .projects-title{display:flex;align-items:center;justify-content:space-between;margin:6px 0 12px}
+    .projects-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:16px;
+    }
+    @media (max-width:900px){ .projects-grid{grid-template-columns:1fr} }
+img{
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+}
+    .proj{
+        
+      background:var(--card);
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 8px 30px rgba(12,18,40,0.04);
+    }
+    .proj-img{width:100%;height:160px;object-fit:cover;display:block}
+    .proj-body{padding:12px}
+    .proj-body h4{margin:0 0 6px;font-size:15px}
+    .proj-body p{margin:0;color:var(--muted);font-size:13px}
+
+    /* footer small */
+    .footer-note{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+
+
+
+
+    body {
+      font-size: 20px;
+      text-align: center;
+      margin: 0;
+      font-family: "Cairo", sans-serif;
+      background: #f5f7fa;
+      color: #0c0e11;
+      line-height: 1.6;
+    }
+
+    
+    h2.section-title {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 700;
+       margin-bottom: 15px; 
+      border-right: 4px solid #0a0a0a;
+      padding-right: 8px;
+      color: #0c0c0c;
+    }
+
+   
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+
+
+
+    
+
+    
+
+    .card p {
+      font-size: 14px;
+      color: #0f0f0f;
+      margin: 0;
+    }
+
+    
+
+    .badge {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 13px;
+      background: #e0e7ff;
+      color: #1e40af;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+
+    .section-footer {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #5274e2;
+      color: #fff;
+      text-decoration: none;
+     
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      text-align: center;
+      background: #7ae2d1;
+    }
+
+    .clients {
+      
+      background: #ebe7e7da;
+      margin-top: 40px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    body {
+      text-align: center;
+      font-family: "Cairo", sans-serif;
+      margin: 0;
+      background: #f8f9fc;
+      color: #333;
+    }
+    
+    .container {
+      
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    h2 {
+      
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    /* --- قسم آراء العملاء --- */
+    .testimonials {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 40px;
+    }
+
+    .testimonial {
+      border-bottom: 1px solid #eee;
+      padding: 15px 0;
+    }
+
+    .testimonial:last-child {
+      border-bottom: none;
+    }
+
+    .testimonial p {
+      margin: 0 0 10px;
+    }
+
+    .testimonial span {
+      font-weight: bold;
+      color: #007bff;
+    }
+
+    /* --- قسم التواصل --- */
+    .contact-info {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 40px;
+
+
+      
+
+
+
+
+    }
+
+ 
+
+
+
+    .contact-info div {
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .contact-info i {
+      margin-left: 8px;
+      color: #73aae4;
+    }
+    h2{
+      text-align: center;
+    }
+
+
+    .social {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .social a {
+      text-decoration: none;
+      font-size: 20px;
+      background: #007bff;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 50%;
+      transition: 0.3s;
+    }
+
+    .social a:hover {
+      background: #0056b3;
+    }
+
+    /* --- نموذج الرسالة --- */
+    .contact-form {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 40px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 14px;
+      background: #007bff;
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #0056b3;
+    }
+
+    /* --- الفوتر --- */
+    footer {
+        font-size: 20px;
+
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      
+    }
+
+    .about {   
+  display: flex;   
+  gap: 18px;   
+  align-items: flex-start;   
+  justify-content: center; /* تمركز المحتوى أفقياً */   
+  text-align: center;      /* تمركز النص داخل البلوك */   
+  flex-wrap: wrap;   
+}   
+.about img {
+width: 200px;        
+height: 200px;       
+object-fit: cover;
+border-radius: 50%;  
+display: block;
+margin: 0 auto 12px auto; 
+border: 6px solid rgba(255,255,255,0.12);
+box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+
+.detailed-about-card h2 {
+font-size: 22px;
+margin-bottom: 8px;
+}
+
+ تنسيق مربع رقم الهاتف /
+.phone-box {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+border: 2px solid #7395dd; 
+padding: 10px 14px;
+border-radius: 10px;
+background: linear-gradient(180deg, #fff, #f1f7ff);
+font-weight: 700;
+direction: ltr; 
+}
+.phone-box a {
+color: #0b1220;
+text-decoration: none;
+font-weight: 800;
+}
+
+/* تنسيقات خفيفة للمسافات بحيث لا تتأثر باقي التخطيطات */
+#about { width: 100%; display:block; }
+.detailed-about-card { text-align: center; }
+
+/* ضمان استجابة على شاشات صغيرة */
+@media (max-width: 720px) {
+.about img { width: 160px; height:160px; }
+.detailed-about-card h2 { font-size: 20px; }
+}
+
+/* لمسات خفيفة على أيقونات الشبكات الاجتماعية */
+.social a { min-width:44px; display:inline-flex; align-items:center; justify-content:center; height:36px; border-radius:8px; font-weight:700; text-decoration:none; }
+
+  </style>   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </style>
+
+
+
+  </style>
+</head>
+
+
+
+
+
+
+
+
+
+
+  </style>
+
+<style>
+
+  
+</style>
+</head>
+<body>
+
+
+  <main class="main">
+    <div class="about">
+      <div class="text">
+        <section id="about">
+            
+            <img src="IMG-20250918-WA0040.jpg" alt="الصورة الشخصية">
+            <section class="card detailed-about-card">
+              <h2>نبذة عني</h2>
+        <h2>مهندسة برمجيات متعدد المهارات</h2>
+        <p>أنا امية، مهندسة برمجيات وتقنية معلومات مع أكثر من 3 سنوات من الخبرة في تطوير تطبيقات الويب والموبايل، الشبكات، والأمن السيبراني. أقدم حلولًا تقنية متكاملة للشركات والمؤسسات مع التركيز على الجودة والأمان وتجربة المستخدم.</p>
+
+        <div class="skills">
+          <div class="skill">
+            <div class="label"><span>تطوير تطبيقات الموبايل</span><strong>90%</strong></div>
+            <div class="bar"><i style="width:90%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label"><span>الشبكات والأمن السيبراني</span><strong>85%</strong></div>
+            <div class="bar"><i style="width:85%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label"><span>الذكاء الاصطناعي</span><strong>80%</strong></div>
+            <div class="bar"><i style="width:80%"></i></div>
+          </div>
+
+          <div class="tags">
+            <div class="tag">Node.js</div>
+            <div class="tag">React</div>
+            <div class="tag">Python</div>
+            <div class="tag">JavaScript</div>
+            <div class="tag">Docker</div>
+            <div class="tag">AWS</div>
+            <div class="tag">Flutter</div>
+          </div>
+        </div>
+      </div>
+
+      
+
+        
+        </div>
+      </div>
+    </div>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+  
+        </div>
+         <div class="center" style="flex-direction:column;align-items:center">
+           
+        </div> 
+       
+      <div class="stats">
+        <div class="stat"><strong>150+</strong><span>مشروع منجز</span></div>
+        <div class="stat"><strong>4+</strong><span>سنوات خبرة</span></div>
+      </div>
+      <div class="stats" style="margin-top:10px">
+        <div class="stat"><strong>45+</strong><span>عملاء راضون</span></div>
+        <div class="stat"><strong>15+</strong><span>شهادات</span></div>
+      </div>
+    </div>
+  </aside>
+  
+
+  
+          
+    <div class="section">
+      <h3>الخبرات</h3>
+      
+        <p>تصميم وبناء أنظمة إدارة المحتوى</p>
+        <p>تطوير واجهات مستخدم تفاعلية</p>
+        <p>تنفيذ سياسات أمنية وبنى تحتية سحابية</p>
+      </p>
+    </div>
+    <section class="grid" aria-label="خدمات ومهارات">
+        <article class="card">
+          <div class="icon">🛡️</div>
+          <div>
+            <h3>الأمن السيبراني</h3>
+            <p>حماية البنية التحتية والبيانات من التهديدات الإلكترونية مع حلول شاملة للتقييم والاستجابة.</p>
+            <div class="tags">
+              <span class="tag">Firewall</span>
+              <span class="tag">SIEM</span>
+              <span class="tag">Pentest</span>
+            </div>
+          </div>
+        </article>
+  
+        <article class="card">
+          <div class="icon">☁️</div>
+          <div>
+            <h3>الحوسبة السحابية</h3>
+            <p>تصميم وتنفيذ حلول سحابية مرنة مع مراعاة الأداء والتكلفة والوثوقية.</p>
+            <div class="tags">
+              <span class="tag">AWS</span>
+              <span class="tag">Azure</span>
+              <span class="tag">GCP</span>
+            </div>
+          </div>
+        </article>
+  
+        <article class="card">
+          <div class="icon">🤖</div>
+          <div>
+            <h3>الذكاء الاصطناعي</h3>
+            <p>تطوير حلول تعلم آلي لتحسين العمليات واتخاذ القرار بدقة وكفاءة.</p>
+            <div class="tags">
+              <span class="tag">TensorFlow</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">NLP</span>
+            </div>
+          </div>
+        </article>
+  
+        <article class="card">
+          <div class="icon">🌐</div>
+          <div>
+            <h3>الشبكات</h3>
+            <p>تصميم بنى شبكية آمنة وقابلة للتوسع مع خبرة في الـ LAN، WAN، والـ VPN.</p>
+            <div class="tags">
+              <span class="tag">Cisco</span>
+              <span class="tag">Kubernetes</span>
+              <span class="tag">Docker</span>
+            </div>
+          </div>
+        </article>
+      </section>
+  
+      <!-- projects -->
+      <section>
+        <div class="projects-title">
+          
+  
+           <!-- <h2 >أعمالي </h2>  -->
+            
+           <p  >
+            
+
+            
+           <h3>
+           💻 اعمالي💻
+            
+            
+            مجموعة مختارة من المشاريع التي قمت بتطوريها وتنفيذها لعملاء متنوعين في مختلف المجالات</h3></p> 
+        </div>
+      </section>
+        <div class="projects-grid">
+          
+
+         
+
+ 
+
+
+
+           <div class="grid">
+            <div class="card">
+              <img src="Screenshot_٢٠٢٥٠٩٢٥-٢١٠٣٠٩~2.png" alt="تطبيق عقارات">
+              <h3>موقع الخدمات المصرفية </h3>
+              <p>كموقع ويب متكامل للخدمات المصرفية لأحد البنوك الرئدة يتيح للعملاء إدارة حساباتهم وإجراء المعاملات بسخولة وامان.</p>
+              <span class="badge">تطبيق موبايل</span>
+            </div>
+      
+            <div class="card">
+              <img src="Screenshot_٢٠٢٥٠٩٢٥-٢١٠٤٠٧~2.png" alt="منصة صحية">
+              <h3>منصة رعاية صحية</h3>
+              <p>منصة  متكاملة لإدارة المستشفيات  والعيادات تشمل  إدارةالمرضى  والمواعيد والسجلات الطبية  والفواتير مع مراعاة معايير الخصوصية والأمان.</p>
+              <span class="badge">نظام متكامل</span>
+            </div>
+
+            
+          </div>
+
+          <div class="grid">
+            <div class="card">
+              <img src="Screenshot_٢٠٢٥٠٩٢٥-٢١٠٣٢٦~2.png" alt="تطبيق عقارات">
+              <h3> موقع الخدمات بيع وشراء السيارات</h3>
+              <p> موقع متكامل للخدمات بيع وشراء واصلاح السيارات لأحد المحلات الرائده يتيح للعملاء  إدارةحساباتهم وإجراء المعاملات شراء وبيع واصلاح.</p>
+              <span class="badge">تطبيق موبايل</span>
+            </div>
+
+
+
+
+
+            <div class="grid">
+              <div class="card">
+                <img src="Screenshot_٢٠٢٥٠٩٢٥-٢١٠٣٥١~2.png" alt="تطبيق عقارات">
+                <h3> نظام مراقبة أمن سيبراني</h3>
+                <p> نظام متكامل لمراقبة وإدارة الأمن السيبراني لشركة اتصالات يتيح مراقبة التخديدات في الوقت الفعلي والإستجابة السريعة للحوادث</p>
+                 <span class="badge">تطبيق موبايل</span>
+              </div> 
+            
+              <div class="card">
+                <img src="Screenshot_٢٠٢٥٠٩٢٥-٢١٠٣٣٨~2.png" alt="تطبيق عقارات">
+                <h3>تطبيق الخدمات المستلزمات الرياضية </h3>
+               <p>تطبيق موبايل متكامل للخدمات المستلزمات الرياضية لأحدث المحلات الرائدة يتيح للعملاءإدارة حساباتهم وإجراءالمعاملات الشراء والدفع بامان</p>
+                <span class="badge">تطبيق موبايل</span>
+              </div> 
+
+
+            
+
+            
+
+
+
+
+
+        </div>
+      </section>
+
+  </main>
+</div>
+
+
+
+
+
+
+
+
+
+
+<h2 class="section-title" style="margin-top:40px;">الشهادات</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AWS Certified Solutions Architect</h3>
+        <p>شهادة معتمدة من Amazon Web Services في تصميم الحلول السحابية.</p>
+        <span class="badge">سارية حتى 2026</span>
+      </div>
+
+      <div class="card">
+        <h3>Certified Information Security Manager</h3>
+        <p>شهادة من ISACA تثبت القدرة على إدارة برامج أمن المعلومات.</p>
+        <span class="badge">سارية حتى 2025</span>
+      </div>
+
+      <div class="card">
+        <h3>Certified Kubernetes Administrator</h3>
+        <p>شهادة من CNCF لإدارة وتشغيل بيئات Kubernetes.</p>
+        <span class="badge">سارية حتى 2025</span>
+      </div>
+
+      <div class="card">
+        <h3>Cisco Certified Network Professional</h3>
+        <p>شهادة من Cisco في تصميم وتشغيل الشبكات المعقدة.</p>
+        <span class="badge">سارية حتى 2024</span>
+      </div>
+    </div>
+
+   
+
+        <!-- قسم آراء العملاء -->
+        <section class="testimonials">
+          <h2>أراء العملاء</h2>
+          <div class="testimonial">
+            <p>تعاملت مع المهندسة امية في مشروع تطوير تطبيق موبايل لشركتنا وكانت التجربة ممتازة من جميع النواحي التزمت بلمواعيد المحددة وقدمت عملا عالي الجودة يفوق توقعاتنا أنصح بشدة بتعامل معها</p>
+            <img src="e.png">
+            <h2>محمدالعتيبي</h2>
+            <p>المدير التنفيذي :شركة تقنية المستقبل</p>
+            
+            
+          </div>
+          <div class="testimonial">
+            <p>قامت المهندسة امية بتطوير نظام أمن سيبراني  متكامل لمؤسستنا وكان العمل احترافي بكل المقاييس يتميز بلفهم العميق للمتطلبات وتقديم حلول مبتكرة للمشكلات المعقدة سنستمر بتعاون معها في المشاريع المستقبلية</p>
+            <img src="w.png">
+           
+            <h2>سارة الخليدي </h2>
+            <p>مديرة تكنولوجيا المعلومات:بنك الاستثمار</p>
+          </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+    
+        <!-- قسم معلومات التواصل -->
+        <section class="contact-info">
+          <h2>معلومات التواصل</h2>
+          <div><i>📧</i>&& البريد الإلكتروني: </div>
+          <div><i>📱</i>###الهاتف</div>
+    <h2>تابعني على</h2>
+          <div class="social">
+            <a href="#">فيس</a>
+            <a href="#">انستا</a>
+            <a href="#">واتس</a>
+            <a href="#">تليجرام</a>
+          </div>
+        </section>
+    
+        <!-- نموذج التواصل -->
+        <section class="contact-form">
+          <h2>إرسال رسالة</h2>
+          <form>
+            <input type="text" placeholder="الاسم" required>
+            <input type="text" placeholder="رقم الهاتف" required>
+            <input type="text" placeholder="الموضوع" required>
+            <textarea rows="5" placeholder="الرسالة" required></textarea>
+            <button type="submit">إرسال الرسالة</button>
+          </form>
+        </section>
+    
+      </div>
+    
+      <!-- الفوتر -->
+      <footer>
+        امية الطيب| مهندسة برمجيات وتقنية المعلومات
+        <br>
+        الرئيسية: نبذة عني مجالات الخبرة أعمالي 
+
+       <br>
+        الشهادات اراء العملاء تواصل معي
+
+        <hr>امية الطيب جميع  الحقوق محفوظة 2025</hr>
+      </footer>
+    
+    </body>
+    </html>
+    
+    
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+</div>      <script>   
+  (function () {   
+    
+    const links = {   
+      facebook: "https://facebook.com/USERNAME",   
+      instagram: "https://instagram.com/USERNAME",   
+      whatsapp: "https://wa.me/967784542392",   
+      telegram: "https://t.me/USERNAME",   
+      phone: "+967784542392" 
+    };   
+document.querySelectorAll('.social-link').forEach(function (el) {   
+  const key = el.getAttribute('data-key');   
+  if (key && links[key]) {   
+    el.setAttribute('href', links[key]);   
+  } else {   
+    
+    el.addEventListener('click', function (ev) { ev.preventDefault(); });   
+  }   
+});   
+
+  
+const phoneLink = document.getElementById('phone-link');   
+const phoneBox = document.getElementById('phone-box');   
+if (phoneLink && links.phone) {   
+  
+  phoneLink.setAttribute('href', 'tel:' + links.phone.replace(/\s+/g, ''));   
+  phoneLink.textContent = links.phone;   
+} else if (phoneLink) {   
+  
+}   
+
+
+})();
+
+</script>  </body>
+
+</html>
+
+  </div>  <script>
+    // يمكنك تعديل النسب في العناصر .bar > i بسهولة أو إضافة تفاعل
+  </script></body>
+</html>
